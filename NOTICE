@@ -1,0 +1,6 @@
+HSBRSIMforStackScanner is derived from Gallo13th/HSBRSIM:
+https://github.com/Gallo13th/HSBRSIM
+
+The derived project remains MIT licensed. Changes in this fork focus on
+StackScanner integration, simulator correctness fixes, benchmark/report tooling,
+decision capture, policy experiments, and public testing workflow improvements.

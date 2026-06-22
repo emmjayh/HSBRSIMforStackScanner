@@ -11,6 +11,13 @@ A clean, extensible Python engine for simulating **Hearthstone Battlegrounds Sol
 > automate, control, read private memory from, or interact directly with the
 > Hearthstone game client.
 
+## Attribution
+
+This project is derived from [Gallo13th/HSBRSIM](https://github.com/Gallo13th/HSBRSIM)
+and remains MIT licensed. This fork adds StackScanner-oriented simulator fixes,
+benchmark/report tooling, decision capture, policy experiments, and public
+testing workflow improvements.
+
 ## Architecture
 
 ### Action-Driven Design
