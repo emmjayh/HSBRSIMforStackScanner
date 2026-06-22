@@ -1,0 +1,60 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+.pytest_cache/
+build/
+dist/
+htmlcov/
+.coverage
+coverage.xml
+
+# Training outputs (excluded from public repo)
+checkpoints/
+logs/
+benchmark_runs/
+artifacts/
+*.log
+*.tmp
+_tmp_*.py
+RESUME.md
+
+# RL training code (excluded from public repo)
+hsrl/env/
+hsrl/train/
+
+# External projects (excluded from public repo)
+fireplace/
+Hearthstone-Deck-Tracker/
+Hearthstone-Deck-Tracker.wiki/
+
+# Collected game data
+data/real_games/
+data/trajectories/
+data/trajectories_clean/
+data/bc_training/
+data/bc_training_v2/
+data/combat_pairs/
+
+# Optional local HearthSim data checkout.
+# The generated JSON caches in data/ are tracked; a fresh hsdata checkout can
+# be cloned locally when regenerating those caches.
+hsdata/
+
+# AI assistant configuration (excluded from public repo)
+AGENTS.md
+CLAUDE.md
+.claude/
+
+# IDE
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Environment
+.env
+.env.*
+.venv/
+venv/
